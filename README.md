@@ -10,8 +10,8 @@
 
 1.  **Склонируйте репозиторий (только бэкенд):**
     ```bash
-    git clone 
-    cd [папка-бэкенда]
+    git clone https://github.com/salimovbeksultan/karada-tasks-backend
+    cd karada-tasks-backend
     ```
 
 2.  **Установите PHP-зависимости:**
@@ -30,4 +30,4 @@
     ```
 
 5.  **Настройте `.env`:**
-    Откройте файл `.env` и укажите ваши настройки для подключения к базе данных (DB_HOST, DB_PORT, DB_DATABASE, DB_
+    Откройте файл `.env` и укажите ваши настройки для подключения к базе данных (DB_DATABASE, DB_USERNAME, DB_PASSWORD)
